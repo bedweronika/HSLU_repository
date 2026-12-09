@@ -64,3 +64,5 @@ print(a_3)
 B = np.hstack ([a_1 , a_2 , a_3])
 print("\nB")
 print(B)
+
+
