@@ -19,12 +19,14 @@ summary(df)
                                                                  Max.   : 179.09   Max.   : 64.184   Max.   :132.6044   Max.   :85.25  
                                                                  NAs    :4         NAs    :4  
 "
+## or   df %>% glimpse()
+
 
 # 3. Calculate the mean of gdppc and life_expectancy per region. What do you observe?
-mean(df$gdppc)   #  [1] 19.6076
-mean(df$life_expectancy)   #  [1] 73.54953
-
+df_gddps_life <- df %>% group_by(region) %>% summarize(gdppc_mean = mean(gdppc), life_expectancy_mean=mean(life_expectancy))
+df_gddps_life
+# life expectancy does no depends so much  on gdppc 
 
 
 # 4. Create a graph of the relationship between gdppc and life_expectancy at the regional level (as calculated in (3)). 
-plot(df$gdppc, df$life_expectancy)
+plot(df_gddps_life$gdppc_mean, df_gddps_life$life_expectancy_mean)
