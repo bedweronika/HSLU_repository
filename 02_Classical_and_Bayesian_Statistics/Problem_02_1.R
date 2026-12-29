@@ -28,10 +28,11 @@ boxplot(df['age.husband']-df['age.wife'])
 
 # d) Interpret the median and quartiles in the box plot. What can you say about the outliers?
 '
-approximated values of the boxplot of difference between observations age.husband and age.wife
+approximated values of the boxplot of difference between observations 
+age.husband and age.wife
 median is 2
 1.st quantile is 0
-3dt quantile is 4.5
+3th quantile is 4.5
 Largest normal observation is 10
 lowest normal observation is -5
 outliners for values: -12, -8, 11, 12, 15, 20
