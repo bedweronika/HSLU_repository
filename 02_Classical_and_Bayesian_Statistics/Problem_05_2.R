@@ -28,12 +28,12 @@ p = 1/36 * c(1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1)
 p
 
 E_X <- sum(x*p)
-E_X
+E_X # [1] 7
 # Expected value is 7, the sum of eyes is symmetrical 
 
 var_X <- sum((x - E_X)^2 * p)
 sd_X <- sqrt(var_X)
-sd_X
+sd_X # [1] 2.415229
 # standard variation is 2.41
 
 # expected value of sum of eyes during roll of 2 dice in one time is 7 +- 2.42
