@@ -1,9 +1,10 @@
 "
-A cigarette manufacturer pretends that the nicotine content in a cigarette is on average
-2.2 mg with standard deviation ofz 0.3 mg. However, for a sample of 100 randomly
-selected cigarettes, the sample mean is 3.1 mg.
-If the cigarette manufacturer’s statement is true, what is the probability that the sample
-mean reaches a value of 3.1 mg or more? Interpret your result.
+A cigarette manufacturer pretends that the nicotine content in a cigarette is 
+on average 2.2 mg with standard deviation ofz 0.3 mg. 
+However, for a sample of 100 randomly selected cigarettes, the sample mean 
+is 3.1 mg.
+If the cigarette manufacturer’s statement is true, what is the probability that 
+the sample mean reaches a value of 3.1 mg or more? Interpret your result.
 
 "
 mean_val <- 2.2    #mg

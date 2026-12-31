@@ -82,7 +82,20 @@ alternative hypothesis: true location is not equal to 0
 "b) 
     I) unpaired - there is no any connection between tested women and men
         onesife - we want to check if men are higer then women
-    II) H0: miu_m = miu_w
-        HA: miu_m > miu_w
+    II) H0: The differences between the height of husband and wife is equal 13 
+        HA:  The differences between the height of husband and wife is not equal 13  
     III) 
 "
+diff_height <- mf$height.husband - mf$height.wife
+t.test(diff_height-13)
+"
+	One Sample t-test
+
+data:  diff_height - 13
+t = -0.76053, df = 169, p-value = 0.448
+alternative hypothesis: true mean is not equal to 0
+95 percent confidence interval:
+ -1.5863407  0.7039878
+sample estimates:
+ mean of x 
+-0.441176"

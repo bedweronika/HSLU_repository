@@ -16,7 +16,7 @@ Basel 10.4 8.91 11.7 29.9 46.3 25.0 29.4
 Assume that the daily differences Di between the quantities of MDMA extracted per
 thousand inhabitants in the wastewater of Zurich and Basel are independently normally distributed with expected value µD and standard deviation σD.
 Hint:
-  ... <- read.table("...", header = TRUE)
+  ... <- read.table('...', header = TRUE)
 (∗∗) a) Estimate (calculate) from the data the mean and standard deviation of the differences, i.e. µbD and bσD.
 (∗) b) Are the samples paired or unpaired? Justify your answer.
 (∗) c) Formulate the null hypothesis and the alternative hypothesis if you want to check
@@ -49,8 +49,7 @@ HA: d <> 0  The daily difference between Zurich and Basel is not equal 0
 
 "d)"
 t.test(d, paired = FALSE)
-"
-	One Sample t-test
+"	One Sample t-test
 
 data:  d
 t = 2.0413, df = 6, p-value = 0.08729
@@ -59,8 +58,7 @@ alternative hypothesis: true mean is not equal to 0
  -4.027829 44.567829
 sample estimates:
 mean of x 
-    20.27 
-"
+    20.27 "
 "p-value is bigger then 0.05, we do not reject null hypothesis, so statisticly theres is not significant differecne between Zurich and Basel mdma mearurements"
 
 
@@ -68,3 +66,4 @@ mean of x
 
 
 "f) estimated mean equal 20.27 is containted in confidence interval"
+wilcox.test(d, paired = FALSE, conf.level = 0.95)
