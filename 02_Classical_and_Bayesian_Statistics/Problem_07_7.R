@@ -59,4 +59,9 @@ Both tests say the same thing: the drug works. Wilcoxon's p-value is bigger,
 but that's not because its answer is worse. Wilcoxon throws away the exact 
 numbers and only looks at their order (which patient dropped more, which less). 
 It keeps less information, so it is weaker at spotting a real effect.
-Here n = 10, and with only 10 patients the smallest p-value Wilcoxon can ever give is 1/1024 ≈ 0.001 — and that's exactly what we got. So Wilcoxon simply hit its limit. Same conclusion, just a bigger p. And if the data were skewed, it would be the t-test p-value we shouldn't trust. "
+Here n = 10, and with only 10 patients the smallest p-value Wilcoxon can ever 
+give is 1/1024 ≈ 0.001 — and that's exactly what we got. So Wilcoxon simply hit 
+its limit. Same conclusion, just a bigger p. And if the data were skewed, 
+it would be the t-test p-value we shouldn't trust. 
+However, the t-test suggests that it is more “precise”. This is true, but only if the
+data are normally distributed, which is often not known."
